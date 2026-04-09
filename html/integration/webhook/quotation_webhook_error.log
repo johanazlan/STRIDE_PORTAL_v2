@@ -1,0 +1,12 @@
+ [28-Dec-2025 18:54:03 Asia/Kuala_Lumpur] PHP Warning:  file_put_contents(/var/www/s1.zone82.com/elims/generated_indemnity/STRIDE_SEW_2025_B792C_indemnity_1766919243.pdf): Failed to open stream: Permission denied in /var/www/s1.zone82.com/html/vendor/setasign/fpdf/fpdf.php on line 1026
+[28-Dec-2025 18:54:03 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught Exception: FPDF error: Unable to create output file: /var/www/s1.zone82.com/elims/generated_indemnity/STRIDE_SEW_2025_B792C_indemnity_1766919243.pdf in /var/www/s1.zone82.com/html/vendor/setasign/fpdf/fpdf.php:267
+Stack trace:
+#0 /var/www/s1.zone82.com/html/vendor/setasign/fpdf/fpdf.php(1027): FPDF->Error()
+#1 /var/www/s1.zone82.com/html/functions/indemnity_pdf.php(92): FPDF->Output()
+#2 /var/www/s1.zone82.com/html/integration/webhook/receive_quotation.php(324): generate_indemnity_attachment()
+#3 {main}
+  thrown in /var/www/s1.zone82.com/html/vendor/setasign/fpdf/fpdf.php on line 267
+[02-Apr-2026 22:37:38 Asia/Kuala_Lumpur] PHP Warning:  move_uploaded_file(/var/www/s1.zone82.com/elims/26_00019_69ce7f329d58e.pdf): Failed to open stream: No such file or directory in /var/www/stride.sistem2u.my/html/integration/webhook/receive_quotation.php on line 135
+[02-Apr-2026 22:37:38 Asia/Kuala_Lumpur] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpngorrk9pk7rebe6n6CP&quot; to &quot;/var/www/s1.zone82.com/elims/26_00019_69ce7f329d58e.pdf&quot; in /var/www/stride.sistem2u.my/html/integration/webhook/receive_quotation.php on line 135
+[02-Apr-2026 22:49:05 Asia/Kuala_Lumpur] PHP Warning:  move_uploaded_file(/var/www/s1.zone82.com/elims/25_00052_69ce81e15f58e.pdf): Failed to open stream: No such file or directory in /var/www/stride.sistem2u.my/html/integration/webhook/receive_quotation.php on line 135
+[02-Apr-2026 22:49:05 Asia/Kuala_Lumpur] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpsu1af06icsa16Y0B3nh&quot; to &quot;/var/www/s1.zone82.com/elims/25_00052_69ce81e15f58e.pdf&quot; in /var/www/stride.sistem2u.my/html/integration/webhook/receive_quotation.php on line 135

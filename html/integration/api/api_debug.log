@@ -1,0 +1,979 @@
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 1,
+        "department": "Bahagian Teknologi Maritim",
+        "order_type": "Tender",
+        "tender_ref": "Tender456",
+        "test_request": "Test request for Sample A and Sample B for Test ABC."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 2,
+        "department": "Bahagian Teknologi Prestasi Angkatan",
+        "order_type": "Tender",
+        "tender_ref": "Tender123",
+        "test_request": "Test request for Sample Y and Sample Z for Test XYZ."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 1,
+        "department": "Bahagian Teknologi Maritim",
+        "order_type": "Tender",
+        "tender_ref": "Tender456",
+        "test_request": "Test request for Sample A and Sample B for Test ABC."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 2,
+        "department": "Bahagian Teknologi Prestasi Angkatan",
+        "order_type": "Tender",
+        "tender_ref": "Tender123",
+        "test_request": "Test request for Sample Y and Sample Z for Test XYZ."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 0,
+        "department": "Bahagian Teknologi Jentera dan AeroAngkasa",
+        "order_type": "Tender",
+        "tender_ref": "T12345",
+        "test_request": "Sample A for Test X\r\\nSample B for Text Y"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 0,
+        "department": "Bahagian Teknologi Roket dan Misil",
+        "order_type": "Tender",
+        "tender_ref": "T12346",
+        "test_request": "Sample A\r\\nSample B\r\\nSample C"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 0,
+        "department": "Bahagian Teknologi Jentera dan AeroAngkasa",
+        "order_type": "Tender",
+        "tender_ref": "T12345",
+        "test_request": "Sample A for Test X\r\\nSample B for Text Y"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": 0,
+        "department": "Bahagian Teknologi Roket dan Misil",
+        "order_type": "Tender",
+        "tender_ref": "T12346",
+        "test_request": "Sample A\r\\nSample B\r\\nSample C"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q111",
+        "department": "Bahagian Teknologi Jentera dan AeroAngkasa",
+        "order_type": "Tender",
+        "tender_ref": "T12345",
+        "test_request": "Sample A for Test X\r\\nSample B for Text Y"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q222",
+        "department": "Bahagian Teknologi Roket dan Misil",
+        "order_type": "Tender",
+        "tender_ref": "T12346",
+        "test_request": "Sample A\r\\nSample B\r\\nSample C"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q10006",
+        "department": "Bahagian Teknologi Perlindungan dan Biofizikal",
+        "order_type": "Tender",
+        "tender_ref": "PT-QC\/2025\/088",
+        "test_request": "Permohonan untuk mendapatkan sebut harga bagi ujian ketulenan dan kepekatan bahan aktif dalam 5 sampel ubat generik. Ujian melibatkan HPLC dan spektroskopi UV."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q10007",
+        "department": "Bahagian Teknologi Perlindungan dan Biofizikal",
+        "order_type": "Tender",
+        "tender_ref": "NL-MICRO\/2025\/021",
+        "test_request": "Permohonan sebut harga bagi ujian mikrobiologi ke atas 10 sampel produk makanan tambahan berbentuk kapsul. Ujian termasuk kiraan jumlah bakteria aerobik dan kewujudan Salmonella spp."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q10008",
+        "department": "Bahagian Teknologi Perlindungan dan Biofizikal",
+        "order_type": "Tender",
+        "tender_ref": "PT-QC\/2025\/088",
+        "test_request": "Permohonan untuk mendapatkan sebut harga bagi ujian ketulenan dan kepekatan bahan aktif dalam 5 sampel ubat generik. Ujian melibatkan HPLC dan spektroskopi UV."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q10010",
+        "department": "Bahagian Teknologi Perlindungan dan Biofizikal",
+        "order_type": "Tender",
+        "tender_ref": "PT-QC\/2025\/088",
+        "test_request": "Permohonan untuk mendapatkan sebut harga bagi ujian ketulenan dan kepekatan bahan aktif dalam 5 sampel ubat generik. Ujian melibatkan HPLC dan spektroskopi UV."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q10011",
+        "department": "Bahagian Teknologi Perlindungan dan Biofizikal",
+        "order_type": "Tender",
+        "tender_ref": "NL-MICRO\/2025\/021",
+        "test_request": "Permohonan sebut harga bagi ujian mikrobiologi ke atas 10 sampel produk makanan tambahan berbentuk kapsul. Ujian termasuk kiraan jumlah bakteria aerobik dan kewujudan Salmonella spp."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/cd187a",
+        "department": "11",
+        "unit": "38",
+        "request_title": "Permohonan blablabla",
+        "request_details": "To test some incendiary ammo created by the company.",
+        "request_samples": "Maklumat sampel blabla",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/cd187a",
+        "department": "11",
+        "unit": "38",
+        "request_title": "Permohonan blablabla",
+        "request_details": "To test some incendiary ammo created by the company.",
+        "request_samples": "Maklumat sampel blabla",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/401d8e",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "request_title": "tajuk permohonan contoh tak berbayar",
+        "request_details": "keterangan permohonan tidak berbayar",
+        "request_samples": "keterangan sampel tidak berbayar",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/401d8e",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "request_title": "tajuk permohonan contoh tak berbayar",
+        "request_details": "keterangan permohonan tidak berbayar",
+        "request_samples": "keterangan sampel tidak berbayar",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/401d8f",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "request_title": "tajuk permohonan contoh tak berbayar",
+        "request_details": "keterangan permohonan tidak berbayar",
+        "request_samples": "keterangan sampel tidak berbayar",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/401d8g",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "request_title": "tajuk permohonan contoh tak berbayar",
+        "request_details": "keterangan permohonan tidak berbayar",
+        "request_samples": "keterangan sampel tidak berbayar",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/401d8g",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "request_title": "tajuk permohonan contoh tak berbayar",
+        "request_details": "keterangan permohonan tidak berbayar",
+        "request_samples": "keterangan sampel tidak berbayar",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/401d8h",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "request_title": "tajuk permohonan contoh tak berbayar",
+        "request_details": "keterangan permohonan tidak berbayar",
+        "request_samples": "keterangan sampel tidak berbayar",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/83c476",
+        "department": "Bahagian Khidmat Pengurusan",
+        "unit": "Unit Pengurusan Sumber Manusia",
+        "request_title": "Analisis Kandungan Tanah Gambut",
+        "request_details": "Kajian penyelidikan mengenai kadar nutrien dalam tanah gambut di kawasan pertanian Sarawak.",
+        "request_samples": "Sampel tanah dari daerah Simunjan",
+        "client_id": "15"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/9eaa7a",
+        "department": "Bahagian Teknologi Perlindungan dan Biofizikal",
+        "unit": "Unit Nyahcemar dan Toksik",
+        "request_title": "Ujian Mikrobiologi Produk Fermentasi",
+        "request_details": "Memohon ujian ke atas bakteria aktif dalam produk probiotik.",
+        "request_samples": "5 botol sampel minuman probiotik",
+        "client_id": "14"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/6210c4",
+        "department": "Bahagian Teknologi Maritim",
+        "unit": "Unit Autonami Maritim",
+        "request_title": "Permohonan Ujian Kualiti Air Sungai",
+        "request_details": "Ujian dijalankan ke atas sampel air Sungai Klang untuk mengenalpasti tahap pencemaran industri.",
+        "request_samples": "Air sungai dikumpulkan dari kawasan industri Seksyen 15.",
+        "client_id": "13"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "KP\/STRIDE\/0f65e8",
+        "department": "Bahagian Teknologi Persenjataan",
+        "order_type": "Non-Tender",
+        "tender_ref": "",
+        "unit": "Unit Amunisi",
+        "test_request": "Permohonan untuk menjalankan analisis keselamatan terhadap sistem perlindungan data yang dibangunkan secara dalaman.",
+        "request_title": "Analisis Keselamatan Perisian Perlindungan Data",
+        "request_details": "Permohonan untuk menjalankan analisis keselamatan terhadap sistem perlindungan data yang dibangunkan secara dalaman.",
+        "request_samples": "Salinan perisian dalam bentuk digital serta konfigurasi sistem ujian."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/0f65e8",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "quotation": "Q00035",
+        "request_title": "Analisis Keselamatan Perisian Perlindungan Data",
+        "request_details": "Permohonan untuk menjalankan analisis keselamatan terhadap sistem perlindungan data yang dibangunkan secara dalaman.",
+        "request_samples": "Salinan perisian dalam bentuk digital serta konfigurasi sistem ujian.",
+        "client_id": "18"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/0f65e8",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "quotation": "Q00035",
+        "request_title": "Analisis Keselamatan Perisian Perlindungan Data",
+        "request_details": "Permohonan untuk menjalankan analisis keselamatan terhadap sistem perlindungan data yang dibangunkan secara dalaman.",
+        "request_samples": "Salinan perisian dalam bentuk digital serta konfigurasi sistem ujian.",
+        "client_id": "18"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/0f65e8",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "quotation": "Q00035",
+        "request_title": "Analisis Keselamatan Perisian Perlindungan Data",
+        "request_details": "Permohonan untuk menjalankan analisis keselamatan terhadap sistem perlindungan data yang dibangunkan secara dalaman.",
+        "request_samples": "Salinan perisian dalam bentuk digital serta konfigurasi sistem ujian.",
+        "client_id": "18"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/2ae552",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "quotation": "Q00037",
+        "request_title": "Flamethrower",
+        "request_details": "to test the heat and durability of the flamethrower",
+        "request_samples": "1 propane gas barrel, 1 flamethrower",
+        "client_id": "20"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/5b0027",
+        "department": "Bahagian Teknologi Instrumentals dan Elektronik",
+        "unit": "Unit Teknologi Komunikasi",
+        "quotation": "Q00039",
+        "request_title": "Pengujian Ketahanan Litar Kawalan Sensor",
+        "request_details": "Menghantar modul elektronik kawalan sensor untuk ujian suhu dan voltan ekstrem.",
+        "request_samples": "Tiga unit PCB dengan pelindung haba",
+        "client_id": "23"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/360c05",
+        "department": "Bahagian Teknologi Jentera dan AeroAngkasa",
+        "unit": "Unit Rekabentuk dan Prestasi Pesawat",
+        "quotation": "Q00040",
+        "request_title": "Ujian Aerodinamik Komponen UAV",
+        "request_details": "Permohonan ujian ke atas komponen aerodinamik untuk dron taktikal yang sedang dibangunkan.",
+        "request_samples": "Dua unit sayap UAV berskala penuh",
+        "client_id": "22"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/eea887",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "quotation": "Q00041",
+        "request_title": "Ujian Balistik 987",
+        "request_details": "Menjalankan ujian balistik 987.",
+        "request_samples": "Sampel 987",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/6b0b12",
+        "department": "Bahagian Teknologi Roket dan Misil",
+        "unit": "Unit Panduan dan Kawalan",
+        "quotation": "",
+        "request_title": "Penilaian Komponen Pemandu Roket",
+        "request_details": "Permohonan untuk ujian kestabilan dan daya tahan sistem kawalan arah roket berskala kecil.",
+        "request_samples": "Komponen logam dan sensor arah roket generasi baharu",
+        "client_id": "27"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/dbfb42",
+        "department": "Bahagian Teknologi Perlindungan dan Biofizikal",
+        "unit": "Unit Nyahcemar dan Toksik",
+        "quotation": "",
+        "request_title": "Ujian Perlindungan Bahan Radioaktif",
+        "request_details": "Ujian penilaian bahan pelindung terhadap pendedahan sinaran gamma di makmal tertutup.",
+        "request_samples": "Bahan komposit berlapis untuk penyerapan sinaran",
+        "client_id": "30"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/7936af",
+        "department": "Bahagian Teknologi Siber",
+        "unit": "Unit Forensik Digital",
+        "quotation": "",
+        "request_title": "Penilaian Sistem Pertahanan Siber Terbenam",
+        "request_details": "Ujian rintis ke atas sistem keselamatan rangkaian dalam peranti IoT untuk aplikasi pertahanan.",
+        "request_samples": "Peranti mikropengawal dengan firmware keselamatan",
+        "client_id": "2"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/445b9a",
+        "department": "Bahagian Teknologi Prestasi Angkatan",
+        "unit": "Unit Analisis Tekstil",
+        "quotation": "",
+        "request_title": "Ujian Prestasi Peralatan Bebanan Askar",
+        "request_details": "Kajian terhadap keberkesanan dan keselesaan peralatan bebanan baharu untuk pasukan infantri.",
+        "request_samples": "Rangka sokongan ergonomik dan jaket taktikal",
+        "client_id": "1"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "KP\/STRIDE\/59e122",
+        "department": "Bahagian Teknologi Persenjataan",
+        "unit": "Unit Amunisi",
+        "quotation": "Q00048",
+        "request_title": "Electric Infused 9mm Pistol bullets",
+        "request_details": "To test the current of the electric infused 9mm pistol bullets",
+        "request_samples": "50x electric 9mm pistol bullets, 5x 9mm Pistols.",
+        "client_id": "9"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "ABU BIN AHMAD",
+        "quotation": "Q00154",
+        "approval_date": "12-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00154",
+        "approval_date": "12-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00154",
+        "approval_date": "12-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00154",
+        "approval_date": "12-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00154",
+        "approval_date": "12-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00154",
+        "approval_date": "12-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00154",
+        "approval_date": "12-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user1",
+        "quotation": "Q00193",
+        "approval_date": "29-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user1",
+        "quotation": "Q00193",
+        "approval_date": "29-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user1",
+        "quotation": "Q00193",
+        "approval_date": "29-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user1",
+        "quotation": "Q00193",
+        "approval_date": "29-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user1",
+        "quotation": "Q00193",
+        "approval_date": "29-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user1",
+        "quotation": "Q00193",
+        "approval_date": "29-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/DRW\/2025\/e8c22",
+        "quotationno": "Q00194",
+        "reason": "ujian perlu dilakukan semula. tukar parameter"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00211",
+        "approval_date": "30-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "portal_id": "STRIDE\/TEK\/2025\/30f1b",
+        "quotationno": "Q00212",
+        "reason": "Perlu ujian tambahan."
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "STRIDE\/DRW\/2025\/474fd",
+        "department": "Bahagian Teknologi Prestasi Angkatan",
+        "order_type": "Ujian Tender",
+        "tender_ref": "",
+        "customer_reference": "",
+        "unit": "Unit Peralatan Personel",
+        "client_id": "",
+        "test_request": "ujian xxx",
+        "request_title": "MUHD&amp;#039;S DESIGN (DALAMAN)",
+        "request_details": "ujian xxx",
+        "request_samples": "sampel xxx",
+        "sample_quantity": "0",
+        "sample_description": ""
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q76",
+        "department": "Bahagian Teknologi Elektronik & Komunikasi",
+        "order_type": "Ujian Tender",
+        "tender_ref": "T123456",
+        "customer_reference": "-",
+        "unit": "Unit Teknologi Optronik",
+        "client_id": "-",
+        "test_request": "SEBUT HARGA UNTUK TENDER",
+        "request_title": "SEBUT HARGA UNTUK TENDER",
+        "request_details": "SEBUT HARGA UNTUK TENDER",
+        "request_samples": "Sampel X",
+        "sample_quantity": "-",
+        "sample_description": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "username": "user2",
+        "quotation": "Q00220",
+        "approval_date": "31-07-2025"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q13",
+        "department": "",
+        "order_type": "Ujian Tender",
+        "tender_ref": "TENDER\/X\/123",
+        "customer_reference": "-",
+        "unit": "",
+        "client_id": "-",
+        "test_request": "UJIAN SUPER X",
+        "request_title": "UJIAN SUPER X",
+        "request_details": "UJIAN SUPER X",
+        "request_samples": "UJIAN SUPER X",
+        "sample_quantity": "-",
+        "sample_description": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q15",
+        "department": "Bahagian Teknologi Aeroangkasa",
+        "order_type": "Ujian Tender",
+        "tender_ref": "TENDER\/Z\/1",
+        "customer_reference": "-",
+        "unit": "Unit Rekabentuk dan Prestasi Pesawat",
+        "client_id": "-",
+        "test_request": "UJIAN SUPER Z",
+        "request_title": "UJIAN SUPER Z",
+        "request_details": "UJIAN SUPER Z",
+        "request_samples": "UJIAN SUPER Z",
+        "sample_quantity": "-",
+        "sample_description": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q17",
+        "department": "Bahagian Teknologi Robotik & Kecerdasan Buatan",
+        "order_type": "Ujian Tender",
+        "tender_ref": "INTEL\/123",
+        "customer_reference": "-",
+        "unit": "Unit Kecerdasan Buatan",
+        "client_id": "-",
+        "test_request": "UJIAN DRONE",
+        "request_title": "UJIAN DRONE",
+        "request_details": "UJIAN DRONE",
+        "request_samples": "UJIAN DRONE",
+        "sample_quantity": "-",
+        "sample_description": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "Q18",
+        "department": "Bahagian Teknologi Prestasi Angkatan",
+        "order_type": "Ujian Tender",
+        "tender_ref": "MS1928\/08\/2025",
+        "customer_reference": "-",
+        "unit": "Unit Petroleum, Minyak & Pelincir",
+        "client_id": "-",
+        "test_request": "minyak pesawat untuk tangki bowser",
+        "request_title": "PERMOHONAN MINYAK PESAWAT",
+        "request_details": "minyak pesawat untuk tangki bowser",
+        "request_samples": "tangki bowser",
+        "sample_quantity": "-",
+        "sample_description": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "KP\/STRIDE\/7f8e7b",
+        "department": "Bahagian Perancangan Strategik & Pengurusan Teknologi",
+        "order_type": "Ujian Berbayar",
+        "tender_ref": "",
+        "customer_reference": "T123",
+        "unit": "Unit Pengurusan Teknologi",
+        "client_id": "18",
+        "test_request": "xxx",
+        "request_title": "TTT",
+        "request_details": "xxx",
+        "request_samples": "yyy",
+        "sample_quantity": "XXX",
+        "sample_description": "Ujian X"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "STRIDE\/FUV\/2025\/f0764",
+        "order_type": "Ujian Berbayar",
+        "department": "Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk",
+        "unit": "",
+        "quotation": "Q00265",
+        "request_title": "",
+        "request_details": "xxx",
+        "request_samples": "M14, 14X bullets",
+        "client_id": "3",
+        "sample_quantity": "xxxx",
+        "customer_reference": "EXAM10293\/08\/2025",
+        "sample_description": "xxx",
+        "tenderer_ref": "-",
+        "tender_ref": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "STRIDE\/FUV\/2025\/f0764",
+        "order_type": "Ujian Berbayar",
+        "department": "Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk",
+        "unit": "Unit Senjata",
+        "quotation": "Q00265",
+        "request_title": "",
+        "request_details": "xxx",
+        "request_samples": "M14, 14X bullets",
+        "client_id": "3",
+        "sample_quantity": "xxxx",
+        "customer_reference": "EXAM10293\/08\/2025",
+        "sample_description": "xxx",
+        "tenderer_ref": "-",
+        "tender_ref": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "STRIDE\/FUV\/2025\/f0764",
+        "order_type": "Ujian Berbayar",
+        "department": "Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk",
+        "unit": "Unit Senjata",
+        "quotation": "Q00265",
+        "request_title": "EXAMPLE NOW",
+        "request_details": "xxx",
+        "request_samples": "M14, 14X bullets",
+        "client_id": "3",
+        "sample_quantity": "xxxx",
+        "customer_reference": "EXAM10293\/08\/2025",
+        "sample_description": "xxx",
+        "tenderer_ref": "-",
+        "tender_ref": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "TEST_ORDER",
+        "stride_id": "STRIDE\/FUV\/2025\/f0764",
+        "order_type": "Ujian Berbayar",
+        "department": "Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk",
+        "unit": "Unit Senjata",
+        "quotation": "Q00265",
+        "request_title": "EXAMPLE NOW",
+        "request_details": "xxx",
+        "request_samples": "M14, 14X bullets",
+        "client_id": "3",
+        "sample_quantity": "xxxx",
+        "customer_reference": "EXAM10293\/08\/2025",
+        "sample_description": "xxx",
+        "tenderer_ref": "-",
+        "tender_ref": "-"
+    }
+}
+[Payload] {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "data": {
+        "action": "ORDER",
+        "stride_id": "STRIDE\/CNS\/2025\/7e8af",
+        "department": "Bahagian Teknologi Maritim",
+        "order_type": "",
+        "tender_ref": "",
+        "customer_reference": "X999",
+        "unit": "Unit Analisis Prestasi dan Material Maritim",
+        "client_id": "2",
+        "test_request": "Ujian Biotek",
+        "request_title": "PERUNDINGAN BIOTEK",
+        "request_details": "Ujian Biotek",
+        "request_samples": "Sampel Biotek",
+        "sample_quantity": "3",
+        "sample_description": "-"
+    }
+}

@@ -1,0 +1,20 @@
+<?php
+require '../config/db.php';
+
+$conn = getDbConnection();
+
+if (isset($_POST['bahagian'])) {
+    $bahagian = intval($_POST['bahagian']);
+
+    $sql = "SELECT id, nama FROM lookup_unit_pengguna WHERE id_bahagian = ?";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("i", $bahagian);
+    $stmt->execute();
+    $result = $stmt->get_result();
+
+    echo '<option value=""></option>';
+    while ($row = $result->fetch_assoc()) {
+        echo '<option value="' . htmlspecialchars($row['id']) . '">' . htmlspecialchars($row['nama']) . '</option>';
+    }
+}
+?>

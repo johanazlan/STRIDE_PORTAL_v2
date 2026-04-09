@@ -1,0 +1,974 @@
+[2026-02-25 12:58:39] Incoming POST: []
+[2026-02-25 12:58:39] _FILES: Array
+(
+)
+
+[2026-02-25 12:59:36] Incoming POST: []
+[2026-02-25 12:59:36] _FILES: Array
+(
+)
+
+[2026-02-25 13:04:53] Incoming POST: []
+[2026-02-25 13:04:53] _FILES: Array
+(
+)
+
+[2026-03-02 13:41:38] Incoming POST: []
+[2026-03-02 13:41:38] _FILES: Array
+(
+)
+
+[2026-03-02 13:43:01] Incoming POST: []
+[2026-03-02 13:43:01] _FILES: Array
+(
+)
+
+[2026-03-02 13:43:54] Incoming POST: []
+[2026-03-02 13:43:54] _FILES: Array
+(
+)
+
+[2026-03-02 13:44:10] Incoming POST: []
+[2026-03-02 13:44:10] _FILES: Array
+(
+)
+
+[2026-03-02 14:48:11] Incoming POST: []
+[2026-03-02 14:48:11] _FILES: Array
+(
+)
+
+[2026-03-02 14:49:29] Incoming POST: []
+[2026-03-02 14:49:29] _FILES: Array
+(
+)
+
+[2026-03-02 14:50:32] Incoming POST: []
+[2026-03-02 14:50:32] _FILES: Array
+(
+)
+
+[2026-03-02 14:51:42] Incoming POST: []
+[2026-03-02 14:51:42] _FILES: Array
+(
+)
+
+[2026-03-02 14:51:46] Incoming POST: []
+[2026-03-02 14:51:46] _FILES: Array
+(
+)
+
+[2026-03-02 14:51:51] Incoming POST: []
+[2026-03-02 14:51:51] _FILES: Array
+(
+)
+
+[2026-03-02 14:52:11] Incoming POST: []
+[2026-03-02 14:52:11] _FILES: Array
+(
+)
+
+[2026-03-02 14:52:14] Incoming POST: []
+[2026-03-02 14:52:14] _FILES: Array
+(
+)
+
+[2026-03-13 16:25:05] Incoming POST: []
+[2026-03-13 16:25:05] _FILES: Array
+(
+)
+
+[2026-04-02 22:37:38] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00019","quotation_reference":"Q00537","amount":"1650.00","quotation_date":"2026-04-02","status":"Draft"}
+[2026-04-02 22:37:38] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => caeOFEQ0fwPkagbr_KK_Quotation_Q00537_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => caeOFEQ0fwPkagbr_KK_Quotation_Q00537_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpngorrk9pk7rebe6n6CP
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109746
+                )
+
+        )
+
+)
+
+[2026-04-02 22:37:38] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=VdtUOES5TBdiIahipPeP6KVAsHZgc1jHzoJ
+[2026-04-02 22:37:38] move_uploaded_file debug: tmpName=/tmp/phpngorrk9pk7rebe6n6CP, exists=yes, is_uploaded_file=yes, dest=/var/www/s1.zone82.com/elims/26_00019_69ce7f329d58e.pdf
+[2026-04-02 22:37:38] move_uploaded_file failed for caeOFEQ0fwPkagbr_KK_Quotation_Q00537_20260402.pdf. Upload dir is not writable. uploadDir=/var/www/s1.zone82.com/elims/, safeName=26_00019_69ce7f329d58e.pdf
+[2026-04-02 22:49:05] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"25\/00052","quotation_reference":"Q00417","amount":"2250.00","quotation_date":"2025-10-14","status":"Draft"}
+[2026-04-02 22:49:05] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 0tQYbPJQmBpBYRQi_KK_Quotation_Q00417_20251014.pdf
+                    [1] => OoaWHuK8zBMdlx1a_KK_Quotation_Q00417_20251014.pdf
+                    [2] => s8RkePw7NrcZ3Qff_KK_Quotation_Q00417_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 0tQYbPJQmBpBYRQi_KK_Quotation_Q00417_20251014.pdf
+                    [1] => OoaWHuK8zBMdlx1a_KK_Quotation_Q00417_20251014.pdf
+                    [2] => s8RkePw7NrcZ3Qff_KK_Quotation_Q00417_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                    [2] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpsu1af06icsa16Y0B3nh
+                    [1] => /tmp/php9qec3rdkg21j5UfBZhI
+                    [2] => /tmp/phpf9v4o0a2m4r24vDF1kM
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 106464
+                    [1] => 110349
+                    [2] => 110172
+                )
+
+        )
+
+)
+
+[2026-04-02 22:49:05] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=ZPYSEba3uBTxcG7uj00k5aqGrZlJq2sm3lH2
+[2026-04-02 22:49:05] move_uploaded_file debug: tmpName=/tmp/phpsu1af06icsa16Y0B3nh, exists=yes, is_uploaded_file=yes, dest=/var/www/s1.zone82.com/elims/25_00052_69ce81e15f58e.pdf
+[2026-04-02 22:49:05] move_uploaded_file failed for 0tQYbPJQmBpBYRQi_KK_Quotation_Q00417_20251014.pdf. Upload dir is not writable. uploadDir=/var/www/s1.zone82.com/elims/, safeName=25_00052_69ce81e15f58e.pdf
+[2026-04-02 22:54:39] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"25\/00052","quotation_reference":"Q00417","amount":"2250.00","quotation_date":"2025-10-14","status":"Draft"}
+[2026-04-02 22:54:39] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 0tQYbPJQmBpBYRQi_KK_Quotation_Q00417_20251014.pdf
+                    [1] => OoaWHuK8zBMdlx1a_KK_Quotation_Q00417_20251014.pdf
+                    [2] => s8RkePw7NrcZ3Qff_KK_Quotation_Q00417_20260402.pdf
+                    [3] => Fxr5BD3nQB7PHgNt_KK_Quotation_Q00417_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 0tQYbPJQmBpBYRQi_KK_Quotation_Q00417_20251014.pdf
+                    [1] => OoaWHuK8zBMdlx1a_KK_Quotation_Q00417_20251014.pdf
+                    [2] => s8RkePw7NrcZ3Qff_KK_Quotation_Q00417_20260402.pdf
+                    [3] => Fxr5BD3nQB7PHgNt_KK_Quotation_Q00417_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                    [2] => application/pdf
+                    [3] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpf1hte2a26n0h5PtYD9J
+                    [1] => /tmp/phpok2ed5ddsiq744ukwTv
+                    [2] => /tmp/phps8nhh1bsk0aoek4fiMB
+                    [3] => /tmp/php3tvc0g4ki0pn9pjjsKG
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 106464
+                    [1] => 110349
+                    [2] => 110172
+                    [3] => 110172
+                )
+
+        )
+
+)
+
+[2026-04-02 22:54:39] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=ZLYwoQAfmzpG3VzWbrgtfzBYoQxuKs6r
+[2026-04-02 22:54:39] move_uploaded_file debug: tmpName=/tmp/phpf1hte2a26n0h5PtYD9J, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00052_69ce832ff104c.pdf
+[2026-04-02 22:54:39] move_uploaded_file debug: tmpName=/tmp/phpok2ed5ddsiq744ukwTv, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00052_69ce832ff10fa.pdf
+[2026-04-02 22:54:39] move_uploaded_file debug: tmpName=/tmp/phps8nhh1bsk0aoek4fiMB, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00052_69ce832ff1145.pdf
+[2026-04-02 22:54:39] move_uploaded_file debug: tmpName=/tmp/php3tvc0g4ki0pn9pjjsKG, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00052_69ce832ff1189.pdf
+[2026-04-02 22:55:58] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00019","quotation_reference":"Q00537","amount":"1650.00","quotation_date":"2026-04-02","status":"Draft"}
+[2026-04-02 22:55:58] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => caeOFEQ0fwPkagbr_KK_Quotation_Q00537_20260402.pdf
+                    [1] => xh3cWxM469lxNYwg_KK_Quotation_Q00537_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => caeOFEQ0fwPkagbr_KK_Quotation_Q00537_20260402.pdf
+                    [1] => xh3cWxM469lxNYwg_KK_Quotation_Q00537_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpe374c7iej9e77PItSnq
+                    [1] => /tmp/phpgbb471emrsqndpg9xXN
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109746
+                    [1] => 109746
+                )
+
+        )
+
+)
+
+[2026-04-02 22:55:58] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=KnmC-bSc6bK9wBrdpwelukW-7AZIMZ9O8Sj
+[2026-04-02 22:55:58] move_uploaded_file debug: tmpName=/tmp/phpe374c7iej9e77PItSnq, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00019_69ce837e57366.pdf
+[2026-04-02 22:55:58] move_uploaded_file debug: tmpName=/tmp/phpgbb471emrsqndpg9xXN, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00019_69ce837e573f0.pdf
+[2026-04-02 22:55:58] Success: portal_id=26/00019, ref=Q00537, pdf=26_00019_69ce837e573f0.pdf, xlsx=
+[2026-04-02 23:02:40] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00020","quotation_reference":"Q00538","amount":"1650.00","quotation_date":"2026-04-02","status":"Draft"}
+[2026-04-02 23:02:40] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => Ti0IrDfu8eCmWFf5_KK_Quotation_Q00538_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => Ti0IrDfu8eCmWFf5_KK_Quotation_Q00538_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/php3nte8ums360taKzGts9
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109739
+                )
+
+        )
+
+)
+
+[2026-04-02 23:02:40] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=KhIk1DwjM-ZkJHYRst_FEZuNRSOCZc28
+[2026-04-02 23:02:40] move_uploaded_file debug: tmpName=/tmp/php3nte8ums360taKzGts9, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00020_69ce85101d7cf.pdf
+[2026-04-02 23:02:40] Success: portal_id=26/00020, ref=Q00538, pdf=26_00020_69ce85101d7cf.pdf, xlsx=
+[2026-04-02 23:04:37] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"25\/00038","quotation_reference":"Q00455","amount":"50.00","quotation_date":"2025-10-14","status":"Draft"}
+[2026-04-02 23:04:37] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 3wdVXl9RusgxiNZW_KK_Quotation_Q00455_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 3wdVXl9RusgxiNZW_KK_Quotation_Q00455_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/php0k2ij94r05s50IQqLt2
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 105941
+                )
+
+        )
+
+)
+
+[2026-04-02 23:04:37] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=nwZr6U-eZq-bz_tBsKhkx4DlE7VcqJtD
+[2026-04-02 23:04:37] move_uploaded_file debug: tmpName=/tmp/php0k2ij94r05s50IQqLt2, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00038_69ce8585e58a0.pdf
+[2026-04-02 23:04:37] Success: portal_id=25/00038, ref=Q00455, pdf=25_00038_69ce8585e58a0.pdf, xlsx=
+[2026-04-02 23:18:07] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"25\/00038","quotation_reference":"Q00455","amount":"50.00","quotation_date":"2025-10-14","status":"Approved"}
+[2026-04-02 23:18:07] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 3wdVXl9RusgxiNZW_KK_Quotation_Q00455_20260402.pdf
+                    [1] => CFEJa7dGOawjmuHM_KK_Quotation_Q00455_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 3wdVXl9RusgxiNZW_KK_Quotation_Q00455_20260402.pdf
+                    [1] => CFEJa7dGOawjmuHM_KK_Quotation_Q00455_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/php1hii7s528j934jmWmGp
+                    [1] => /tmp/php9i56jqttfgtuacvaEEB
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 105941
+                    [1] => 105941
+                )
+
+        )
+
+)
+
+[2026-04-02 23:18:07] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=n6koL2BIhWVO6tb_TjjIxVCh6jmTGoL6Me0
+[2026-04-02 23:18:07] move_uploaded_file debug: tmpName=/tmp/php1hii7s528j934jmWmGp, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00038_69ce88afb167e.pdf
+[2026-04-02 23:18:07] move_uploaded_file debug: tmpName=/tmp/php9i56jqttfgtuacvaEEB, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00038_69ce88afb1712.pdf
+[2026-04-02 23:18:07] No applicant found for portal_id=25/00038
+[2026-04-02 23:18:07] Success: portal_id=25/00038, ref=Q00455, pdf=25_00038_69ce88afb1712.pdf, xlsx=
+[2026-04-02 23:34:37] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"25\/00038","quotation_reference":"Q00539","amount":"700.00","quotation_date":"2026-04-02","status":"Draft"}
+[2026-04-02 23:34:37] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 7NENU0X9HRH0ZxrV_KK_Quotation_Q00539_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 7NENU0X9HRH0ZxrV_KK_Quotation_Q00539_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpdgd9t5420pgn5ZonNs1
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 107314
+                )
+
+        )
+
+)
+
+[2026-04-02 23:34:37] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=Le5QxaQDNEEPreEMSvEDd8tKBkm49hwkHbL
+[2026-04-02 23:34:37] move_uploaded_file debug: tmpName=/tmp/phpdgd9t5420pgn5ZonNs1, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00038_69ce8c8d1c173.pdf
+[2026-04-02 23:34:37] Success: portal_id=25/00038, ref=Q00539, pdf=25_00038_69ce8c8d1c173.pdf, xlsx=
+[2026-04-02 23:36:20] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"25\/00038","quotation_reference":"Q00539","amount":"700.00","quotation_date":"2026-04-02","status":"Approved"}
+[2026-04-02 23:36:20] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 7NENU0X9HRH0ZxrV_KK_Quotation_Q00539_20260402.pdf
+                    [1] => cCXo7xofmMMqmB5A_KK_Quotation_Q00539_20260402.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 7NENU0X9HRH0ZxrV_KK_Quotation_Q00539_20260402.pdf
+                    [1] => cCXo7xofmMMqmB5A_KK_Quotation_Q00539_20260402.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpopjcfrfb2tpbfWms39f
+                    [1] => /tmp/phpj2emv5gtb7jb7PWGOd1
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 107314
+                    [1] => 107314
+                )
+
+        )
+
+)
+
+[2026-04-02 23:36:20] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=O8mEmJ-3kUzqU_zvLBuskxKG03yvmg
+[2026-04-02 23:36:20] move_uploaded_file debug: tmpName=/tmp/phpopjcfrfb2tpbfWms39f, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00038_69ce8cf447b51.pdf
+[2026-04-02 23:36:20] move_uploaded_file debug: tmpName=/tmp/phpj2emv5gtb7jb7PWGOd1, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/25_00038_69ce8cf447bb5.pdf
+[2026-04-02 23:36:20] No applicant found for portal_id=25/00038
+[2026-04-02 23:36:20] Success: portal_id=25/00038, ref=Q00539, pdf=25_00038_69ce8cf447bb5.pdf, xlsx=
+[2026-04-03 11:55:17] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00021","quotation_reference":"Q00540","amount":"4960.00","quotation_date":"2026-04-03","status":"Draft"}
+[2026-04-03 11:55:17] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => FSrGqST2ARcAvVAo_KK_Quotation_Q00540_20260403.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => FSrGqST2ARcAvVAo_KK_Quotation_Q00540_20260403.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpnd4gb6svdviu1apnu7I
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109758
+                )
+
+        )
+
+)
+
+[2026-04-03 11:55:17] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=92h9ZtmQMgil1KLYjBGuqWfSlOXeaNNVp
+[2026-04-03 11:55:17] move_uploaded_file debug: tmpName=/tmp/phpnd4gb6svdviu1apnu7I, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00021_69cf3a2504145.pdf
+[2026-04-03 11:55:17] Success: portal_id=26/00021, ref=Q00540, pdf=26_00021_69cf3a2504145.pdf, xlsx=
+[2026-04-03 11:57:09] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00021","quotation_reference":"Q00540","amount":"4960.00","quotation_date":"2026-04-03","status":"Approved"}
+[2026-04-03 11:57:09] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => FSrGqST2ARcAvVAo_KK_Quotation_Q00540_20260403.pdf
+                    [1] => aKoRbpEAobO4RSJU_KK_Quotation_Q00540_20260403.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => FSrGqST2ARcAvVAo_KK_Quotation_Q00540_20260403.pdf
+                    [1] => aKoRbpEAobO4RSJU_KK_Quotation_Q00540_20260403.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/php85444ih931vo9Wphg1E
+                    [1] => /tmp/phpmcgcqdmust107gIQ2nj
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109758
+                    [1] => 109758
+                )
+
+        )
+
+)
+
+[2026-04-03 11:57:09] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=_5qQfIrwwZVQh8vNWilmH3b-2cMY30DkWUjPj
+[2026-04-03 11:57:09] move_uploaded_file debug: tmpName=/tmp/php85444ih931vo9Wphg1E, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00021_69cf3a9505bce.pdf
+[2026-04-03 11:57:09] move_uploaded_file debug: tmpName=/tmp/phpmcgcqdmust107gIQ2nj, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00021_69cf3a9505c73.pdf
+[2026-04-03 11:57:09] No applicant found for portal_id=26/00021
+[2026-04-03 11:57:09] Success: portal_id=26/00021, ref=Q00540, pdf=26_00021_69cf3a9505c73.pdf, xlsx=
+[2026-04-03 14:52:48] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"Q182","quotation_reference":"Q00541","amount":"350.00","quotation_date":"2026-04-03","status":"Draft"}
+[2026-04-03 14:52:48] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => Lv6IEPwjtpiRhKNp_KK_Quotation_Q00541_20260403.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => Lv6IEPwjtpiRhKNp_KK_Quotation_Q00541_20260403.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/php5lsdufpiddsg9nQqUrj
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 106818
+                )
+
+        )
+
+)
+
+[2026-04-03 14:52:48] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=B2yxZQYFjshea-OnuivYa7uQ0CCO2IAsYXndl
+[2026-04-03 14:52:48] move_uploaded_file debug: tmpName=/tmp/php5lsdufpiddsg9nQqUrj, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/Q182_69cf63c059265.pdf
+[2026-04-03 14:52:48] Success: portal_id=Q182, ref=Q00541, pdf=Q182_69cf63c059265.pdf, xlsx=
+[2026-04-03 15:03:11] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"Q182","quotation_reference":"Q00541","amount":"350.00","quotation_date":"2026-04-03","status":"Approved"}
+[2026-04-03 15:03:11] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => Lv6IEPwjtpiRhKNp_KK_Quotation_Q00541_20260403.pdf
+                    [1] => LGgyG5Coyp3WTqIG_KK_Quotation_Q00541_20260403.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => Lv6IEPwjtpiRhKNp_KK_Quotation_Q00541_20260403.pdf
+                    [1] => LGgyG5Coyp3WTqIG_KK_Quotation_Q00541_20260403.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/php2ner4kufo6rdcqbOnZS
+                    [1] => /tmp/php40mgtsrfun2n8DBcSet
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 106818
+                    [1] => 106818
+                )
+
+        )
+
+)
+
+[2026-04-03 15:03:11] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=ay8rohKP4XqnHyys7UrImXPraG9U19
+[2026-04-03 15:03:11] move_uploaded_file debug: tmpName=/tmp/php2ner4kufo6rdcqbOnZS, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/Q182_69cf662f32940.pdf
+[2026-04-03 15:03:11] move_uploaded_file debug: tmpName=/tmp/php40mgtsrfun2n8DBcSet, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/Q182_69cf662f32a1b.pdf
+[2026-04-03 15:03:11] No applicant found for portal_id=Q182
+[2026-04-03 15:03:11] No applicant found for portal_id=Q182
+[2026-04-03 15:03:11] Success: portal_id=Q182, ref=Q00541, pdf=Q182_69cf662f32a1b.pdf, xlsx=
+[2026-04-06 10:54:29] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00027","quotation_reference":"Q00542","amount":"500.00","quotation_date":"2026-04-06","status":"Draft"}
+[2026-04-06 10:54:29] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => kJ8XX46jrCepkxMO_KK_Quotation_Q00542_20260406.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => kJ8XX46jrCepkxMO_KK_Quotation_Q00542_20260406.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpa9ndcvigldgq8EkavAY
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109448
+                )
+
+        )
+
+)
+
+[2026-04-06 10:54:29] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=DxwKdhlQ1VAGzIkPM6rXCeARy7ZhkDmo
+[2026-04-06 10:54:29] move_uploaded_file debug: tmpName=/tmp/phpa9ndcvigldgq8EkavAY, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00027_69d32065a0deb.pdf
+[2026-04-06 10:54:29] Success: portal_id=26/00027, ref=Q00542, pdf=26_00027_69d32065a0deb.pdf, xlsx=
+[2026-04-06 11:18:11] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00027","quotation_reference":"Q00542","amount":"500.00","quotation_date":"2026-04-06","status":"Approved"}
+[2026-04-06 11:18:11] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => kJ8XX46jrCepkxMO_KK_Quotation_Q00542_20260406.pdf
+                    [1] => uMPKZS936FJ31kvp_KK_Quotation_Q00542_20260406.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => kJ8XX46jrCepkxMO_KK_Quotation_Q00542_20260406.pdf
+                    [1] => uMPKZS936FJ31kvp_KK_Quotation_Q00542_20260406.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phpblj1md0970thc8FsJix
+                    [1] => /tmp/phplro46u3ipfel1mjvCuI
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109448
+                    [1] => 109448
+                )
+
+        )
+
+)
+
+[2026-04-06 11:18:11] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=rYvJauEVHQr-SMArX_hdJ97FlxEgZEl
+[2026-04-06 11:18:11] move_uploaded_file debug: tmpName=/tmp/phpblj1md0970thc8FsJix, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00027_69d325f354ed8.pdf
+[2026-04-06 11:18:11] move_uploaded_file debug: tmpName=/tmp/phplro46u3ipfel1mjvCuI, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00027_69d325f354fe4.pdf
+[2026-04-06 11:18:11] No applicant found for portal_id=26/00027
+[2026-04-06 11:18:11] Success: portal_id=26/00027, ref=Q00542, pdf=26_00027_69d325f354fe4.pdf, xlsx=
+[2026-04-06 12:44:07] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00029","quotation_reference":"Q00543","amount":"475.00","quotation_date":"2026-04-06","status":"Draft"}
+[2026-04-06 12:44:07] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => c1qjnar6QRh9MQcC_KK_Quotation_Q00543_20260406.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => c1qjnar6QRh9MQcC_KK_Quotation_Q00543_20260406.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/phps0qgtse5or2m4Fw9o91
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109441
+                )
+
+        )
+
+)
+
+[2026-04-06 12:44:07] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=WDhrAKPy3P6KBKA7wlvjZFp3M9q9V1sas-m
+[2026-04-06 12:44:07] move_uploaded_file debug: tmpName=/tmp/phps0qgtse5or2m4Fw9o91, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00029_69d33a177d00a.pdf
+[2026-04-06 12:44:07] Success: portal_id=26/00029, ref=Q00543, pdf=26_00029_69d33a177d00a.pdf, xlsx=
+[2026-04-06 12:45:06] Incoming POST: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","portal_id":"26\/00029","quotation_reference":"Q00543","amount":"475.00","quotation_date":"2026-04-06","status":"Approved"}
+[2026-04-06 12:45:06] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => c1qjnar6QRh9MQcC_KK_Quotation_Q00543_20260406.pdf
+                    [1] => dMbegyygodYqus5h_KK_Quotation_Q00543_20260406.pdf
+                )
+
+            [full_path] => Array
+                (
+                    [0] => c1qjnar6QRh9MQcC_KK_Quotation_Q00543_20260406.pdf
+                    [1] => dMbegyygodYqus5h_KK_Quotation_Q00543_20260406.pdf
+                )
+
+            [type] => Array
+                (
+                    [0] => application/pdf
+                    [1] => application/pdf
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => /tmp/php11771lsr3ksl6tQ2pDu
+                    [1] => /tmp/phpgt4a3omqunrke4h8H2z
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 109441
+                    [1] => 109441
+                )
+
+        )
+
+)
+
+[2026-04-06 12:45:06] CONTENT_TYPE=multipart/form-data;charset=UTF-8;boundary=Xo49DKdZtxtonGRBv55x_2HHuRgMMZSxVYE
+[2026-04-06 12:45:06] move_uploaded_file debug: tmpName=/tmp/php11771lsr3ksl6tQ2pDu, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00029_69d33a52eb90d.pdf
+[2026-04-06 12:45:06] move_uploaded_file debug: tmpName=/tmp/phpgt4a3omqunrke4h8H2z, exists=yes, is_uploaded_file=yes, dest=/var/www/stride.sistem2u.my/elims/26_00029_69d33a52eb989.pdf
+[2026-04-06 12:45:06] No applicant found for portal_id=26/00029
+[2026-04-06 12:45:06] Success: portal_id=26/00029, ref=Q00543, pdf=26_00029_69d33a52eb989.pdf, xlsx=
+[2026-04-06 21:25:38] No applicant found for portal_id=
+[2026-04-06 21:25:38] No applicant found for portal_id=
+[2026-04-06 21:42:30] No applicant found for portal_id=
+[2026-04-07 11:33:39] Incoming POST: []
+[2026-04-07 11:33:39] _FILES: Array
+(
+)
+
+[2026-04-07 11:33:50] Incoming POST: []
+[2026-04-07 11:33:50] _FILES: Array
+(
+)
+
+[2026-04-07 11:33:53] Incoming POST: []
+[2026-04-07 11:33:53] _FILES: Array
+(
+)
+
+[2026-04-07 11:38:33] Incoming POST: []
+[2026-04-07 11:38:33] _FILES: Array
+(
+)
+
+[2026-04-07 11:41:04] Incoming POST: []
+[2026-04-07 11:41:04] _FILES: Array
+(
+)
+
+[2026-04-07 11:59:57] Incoming POST: []
+[2026-04-07 11:59:57] _FILES: Array
+(
+)
+
+[2026-04-07 12:00:00] Incoming POST: []
+[2026-04-07 12:00:00] _FILES: Array
+(
+)
+
+[2026-04-07 12:00:50] Incoming POST: []
+[2026-04-07 12:00:50] _FILES: Array
+(
+)
+
+[2026-04-07 15:03:38] Incoming POST: []
+[2026-04-07 15:03:38] _FILES: Array
+(
+    [files] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 
+                )
+
+            [type] => Array
+                (
+                    [0] => 
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => 
+                )
+
+            [error] => Array
+                (
+                    [0] => 4
+                )
+
+            [size] => Array
+                (
+                    [0] => 0
+                )
+
+        )
+
+)
+
+[2026-04-07 15:03:58] Incoming POST: []
+[2026-04-07 15:03:58] _FILES: Array
+(
+)
+
+[2026-04-07 15:04:04] Incoming POST: []
+[2026-04-07 15:04:04] _FILES: Array
+(
+)
+

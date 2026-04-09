@@ -1,0 +1,3223 @@
+[2026-04-02 23:15:29]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:18:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:18:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"user1","quotation":"Q00455","approval_date_pb":"","approvedby_pb":"1","approval_date_upt":"","approvedby_upt":"1"}}
+HTTP Code: 200
+Response: {"result":" Sent successfully for quotation: Q00455","message":"Quotation approved and sent.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-02 23:21:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:24:04]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:27:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:36:15]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:36:20]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"user1","quotation":"Q00539","approval_date_pb":"","approvedby_pb":"1","approval_date_upt":"","approvedby_upt":"1"}}
+HTTP Code: 200
+Response: {"result":" Sent successfully for quotation: Q00539","message":"Quotation approved and sent.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-02 23:39:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:42:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:45:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:51:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-02 23:57:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:03:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:09:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:12:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:24:29]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:27:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:30:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:39:16]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:51:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 00:57:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:00:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:09:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:12:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:18:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:21:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:24:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:27:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:30:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:33:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:39:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:48:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:54:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 01:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:06:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:09:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:18:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:27:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:45:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 02:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:06:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:09:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:27:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:39:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:45:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:48:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 03:57:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:03:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:09:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:15:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:24:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:27:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:36:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:39:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:42:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:45:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 04:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:03:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:09:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:21:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:24:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:27:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:33:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:42:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:48:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 05:57:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:00:08]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:06:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:09:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:15:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:21:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:24:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:27:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:39:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:42:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:48:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:51:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:54:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 06:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:00:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:09:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:18:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:21:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:27:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:33:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 07:57:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:03:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:06:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:09:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:12:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:15:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:18:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:21:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:27:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:33:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:36:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:42:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:48:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:51:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:54:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 08:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:00:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:09:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:12:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:27:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:42:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:51:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:54:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 09:57:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:03:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:09:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:12:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:18:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:27:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:30:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:32:02]
+Request ID: 26/00021
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00021","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 444-4\/5 (47)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00001\/04\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA M14","request_title":"SENJATA M14","request_details":"PERMOHONAN UNTUK SENJATA M14","request_samples":"SAMPEL SENJATA M14","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA M14"}}
+HTTP Code: 200
+Response: {"data":{"action":"ORDER","stride_id":"26/00021","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP/STRIDE/SAB 444-4/5 (47)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00001/04/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA M14","request_title":"SENJATA M14","request_details":"PERMOHONAN UNTUK SENJATA M14","request_samples":"SAMPEL SENJATA M14","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA M14"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success from Request Quotation under API
+
+[2026-04-03 10:33:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:36:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:42:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 10:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:00:08]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:06:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:09:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:12:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:15:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:27:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:33:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:36:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:51:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:57:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 11:57:09]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"user1","quotation":"Q00540","approval_date_pb":"","approvedby_pb":"1","approval_date_upt":"","approvedby_upt":"1"}}
+HTTP Code: 200
+Response: {"result":" Sent successfully for quotation: Q00540","message":"Quotation approved and sent.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-03 12:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:03:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:06:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:09:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:15:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:27:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:30:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:30:02]
+Request ID: 26/00024
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00024","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 222-2\/4 (50)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP0004\/04\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA AWP","request_title":"SENJATA AWP","request_details":"PERMOHONAN UNTUK SENJATA AWP","request_samples":"SAMPEL SENJATA AWP","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA AWP"}}
+HTTP Code: 200
+Response: {"data":{"action":"ORDER","stride_id":"26/00024","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP/STRIDE/SAB 222-2/4 (50)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP0004/04/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA AWP","request_title":"SENJATA AWP","request_details":"PERMOHONAN UNTUK SENJATA AWP","request_samples":"SAMPEL SENJATA AWP","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA AWP"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success from Request Quotation under API
+
+[2026-04-03 12:33:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:36:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:39:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:45:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:48:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:51:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 12:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:00:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:03:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:06:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:09:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:15:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:21:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:27:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:33:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:36:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:42:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:54:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 13:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:00:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:03:04]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:06:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:09:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:15:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:18:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:21:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:27:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:30:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:33:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:36:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:39:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:42:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:45:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:48:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:48:01]
+Request ID: Q182
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"Q182","jilid":"KP\/STRIDE\/ SAB 400-5\/6 (51)","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","order_type":"Ujian Tender","tender_ref":"RT00001\/0304\/2026","customer_reference":"-","unit":"Unit Senjata","client_id":"-","test_request":"PERMOHONAN UNTUK PISTOL OCELOT","request_title":"TENDER UNTUK PISTOL OCELOT","request_details":"PERMOHONAN UNTUK PISTOL OCELOT","request_samples":"SAMPEL PISTOL OCELOT","sample_quantity":"-","sample_description":"-"}}
+HTTP Code: 200
+Response: {"data":{"action":"ORDER","stride_id":"Q182","jilid":"KP/STRIDE/ SAB 400-5/6 (51)","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","order_type":"Ujian Tender","tender_ref":"RT00001/0304/2026","customer_reference":"-","unit":"Unit Senjata","client_id":"-","test_request":"PERMOHONAN UNTUK PISTOL OCELOT","request_title":"TENDER UNTUK PISTOL OCELOT","request_details":"PERMOHONAN UNTUK PISTOL OCELOT","request_samples":"SAMPEL PISTOL OCELOT","sample_quantity":"-","sample_description":"-"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-03 14:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:54:05]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 14:57:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:00:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:03:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:03:11]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"user1","quotation":"Q00541","approval_date_pb":"","approvedby_pb":"2","approval_date_upt":"","approvedby_upt":"1"}}
+HTTP Code: 200
+Response: {"result":" Sent successfully for quotation: Q00541","message":"Quotation approved and sent.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-03 15:06:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:09:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:15:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:18:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:21:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:24:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:27:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:30:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:33:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:36:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:39:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:42:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:45:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:48:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:51:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:54:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 15:57:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 16:00:03]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 16:03:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 16:06:06]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 16:09:01]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 16:10:02]
+Request ID: 26/00026
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00026","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 156-7\/8 (51)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00005\/0304\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA AK74-U","request_title":"SENJATA AK74-U","request_details":"PERMOHONAN UNTUK SENJATA AK74-U","request_samples":"SAMPEL SENJATA AK74-U","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA AK74-U"}}
+HTTP Code: 200
+Response: {"data":{"action":"ORDER","stride_id":"26/00026","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP/STRIDE/SAB 156-7/8 (51)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00005/0304/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA AK74-U","request_title":"SENJATA AK74-U","request_details":"PERMOHONAN UNTUK SENJATA AK74-U","request_samples":"SAMPEL SENJATA AK74-U","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA AK74-U"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success from Request Quotation under API
+
+[2026-04-03 16:12:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-03 16:15:02]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"sitirozanna.yusuf@stride.gov.my","quotation":"Q00439","approval_date_pb":"","approvedby_pb":"34","approval_date_upt":"","approvedby_upt":"71"}}
+HTTP Code: 200
+Response: {"message":"Internal error: Incorrect result size: expected 1, actual 0","status":"error"}
+
+
+
+Insert Failed
+
+[2026-04-06 10:48:02]
+Request ID: 26/00027
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00027","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 345-6\/7 (52)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00006\/0604\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA SCAR-H","request_title":"SENJATA SCAR-H","request_details":"PERMOHONAN UNTUK SENJATA SCAR-H","request_samples":"SAMPEL SENJATA SCAR-H","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA SCAR-H"}}
+HTTP Code: 200
+Response: {"data":{"action":"ORDER","stride_id":"26/00027","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP/STRIDE/SAB 345-6/7 (52)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00006/0604/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA SCAR-H","request_title":"SENJATA SCAR-H","request_details":"PERMOHONAN UNTUK SENJATA SCAR-H","request_samples":"SAMPEL SENJATA SCAR-H","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA SCAR-H"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success from Request Quotation under API
+
+[2026-04-06 11:18:11]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"user1","quotation":"Q00542","approval_date_pb":"","approvedby_pb":"1","approval_date_upt":"","approvedby_upt":"1"}}
+HTTP Code: 200
+Response: {"result":" Sent successfully for quotation: Q00542","message":"Quotation approved and sent.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-06 12:40:02]
+Request ID: 26/00029
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00029","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 354-8\/9 (54)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00008\/0604\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA ARGUS","request_title":"SENJATA ARGUS","request_details":"PERMOHONAN UNTUK SENJATA ARGUS","request_samples":"SAMPEL SENJATA ARGUS","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA ARGUS"}}
+HTTP Code: 200
+Response: {"data":{"action":"ORDER","stride_id":"26/00029","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP/STRIDE/SAB 354-8/9 (54)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00008/0604/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA ARGUS","request_title":"SENJATA ARGUS","request_details":"PERMOHONAN UNTUK SENJATA ARGUS","request_samples":"SAMPEL SENJATA ARGUS","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA ARGUS"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success from Request Quotation under API
+
+[2026-04-06 12:45:07]
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"username":"user1","quotation":"Q00543","approval_date_pb":"","approvedby_pb":"1","approval_date_upt":"","approvedby_upt":"1"}}
+HTTP Code: 200
+Response: {"result":" Sent successfully for quotation: Q00543","message":"Quotation approved and sent.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-06 16:58:01]
+Request ID: 26/00030
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00030","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 888-5\/6 (54)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00009\/0604\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA MAC-10","request_title":"SENJATA MAC-10","request_details":"PERMOHONAN UNTUK SENJATA MAC-10","request_samples":"SAMPEL SENJATA MAC-10","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA MAC-10"}}
+HTTP Code: 302
+Response: 
+
+
+
+Insert Failed  from Request Quotation under API
+
+[2026-04-07 11:12:02]
+Request ID: 26/00031
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00031","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 1987-8\/9 (55)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00010\/0604\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA UZI","request_title":"SENJATA UZI","request_details":"PERMOHONAN UNTUK SENJATA UZI","request_samples":"SAMPEL SENJATA UZI","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA UZI"}}
+HTTP Code: 302
+Response: 
+
+
+
+Insert Failed  from Request Quotation under API
+
+[2026-04-07 11:46:02]
+Request ID: 26/00032
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00032","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 298-5\/6 (56)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00011\/0704\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN SENJATA SVG 1000","request_title":"SENJATA SVG 1000","request_details":"PERMOHONAN SENJATA SVG 1000","request_samples":"SAMPEL SENJATA SVG 1000","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA SVG 1000"}}
+HTTP Code: 302
+Response: 
+
+
+
+Insert Failed  from Request Quotation under API
+
+[2026-04-07 15:46:02]
+Request ID: 26/00034
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"ORDER","stride_id":"26\/00034","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","jilid":"KP\/STRIDE\/SAB 478-7\/8 (58)","order_type":"Ujian Berbayar","tender_ref":"","customer_reference":"TP00013\/0704\/2026","unit":"Unit Senjata","client_id":"40","test_request":"PERMOHONAN UNTUK SENJATA M16","request_title":"SENJATA M16","request_details":"PERMOHONAN UNTUK SENJATA M16","request_samples":"SAMPEL SENJATA M16","sample_quantity":"1","sample_description":"UJIAN RUTIN SENJATA M16"}}
+HTTP Code: 302
+Response: 
+
+
+
+Insert Failed  from Request Quotation under API
+

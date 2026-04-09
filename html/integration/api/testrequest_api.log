@@ -1,0 +1,150 @@
+[2026-02-02 14:05:02]
+Request ID: 26/00009
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00009","order_type":"Ujian Tidak Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"","request_title":"SENJATA MAC-10","request_details":"PERMOHONAN UNTUK MAC-10","request_samples":"SAMPEL MAC-10","client_id":"98","sample_quantity":"1","customer_reference":"TBSEJ00001\/01\/2026","sample_description":"UJIAN RUTIN MAC-10","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"26/00009","order_type":"Ujian Tidak Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"","request_title":"SENJATA MAC-10","request_details":"PERMOHONAN UNTUK MAC-10","request_samples":"SAMPEL MAC-10","client_id":"98","sample_quantity":"1","customer_reference":"TBSEJ00001/01/2026","sample_description":"UJIAN RUTIN MAC-10","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-03-09 13:15:19]
+Request ID: 25/00013
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"25\/00013","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00369","request_title":"M14 ASSAULT RIFLE","request_details":"PERMOHONAN UNTUK M14 ASSAULT RIFLE","request_samples":"M14 ASSAULT RIFLE","client_id":"2","sample_quantity":"1 M14 ASSAULT RIFLE","customer_reference":"BTS00002\/09\/2025","sample_description":"UJIAN RUTIN M14 ASSAULT RIFLE","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"25/00013","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00369","request_title":"M14 ASSAULT RIFLE","request_details":"PERMOHONAN UNTUK M14 ASSAULT RIFLE","request_samples":"M14 ASSAULT RIFLE","client_id":"2","sample_quantity":"1 M14 ASSAULT RIFLE","customer_reference":"BTS00002/09/2025","sample_description":"UJIAN RUTIN M14 ASSAULT RIFLE","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-03-09 13:35:01]
+Request ID: 25/SEW/00006
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"25\/SEW\/00006","order_type":"Permohonan Lain-Lain","department":"Bahagian Teknologi Siber","unit":"Unit Pertahanan Siber","quotation":"Q00520","request_title":"SEWA FASILITI RND","request_details":"Ujian Rutin Fabrik Kain Pelekat","request_samples":"fabrik kain pelekat","client_id":"40","sample_quantity":"1","customer_reference":"RND00001\/12\/2025","sample_description":"-","tenderer_ref":"-","tender_ref":"-"}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"25/SEW/00006","order_type":"Permohonan Lain-Lain","department":"Bahagian Teknologi Siber","unit":"Unit Pertahanan Siber","quotation":"Q00520","request_title":"SEWA FASILITI RND","request_details":"Ujian Rutin Fabrik Kain Pelekat","request_samples":"fabrik kain pelekat","client_id":"40","sample_quantity":"1","customer_reference":"RND00001/12/2025","sample_description":"-","tenderer_ref":"-","tender_ref":"-"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-03-09 14:25:03]
+Request ID: 25/SEW/00006
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"25\/SEW\/00006","order_type":"Permohonan Lain-Lain","department":"Bahagian Teknologi Siber","unit":"Unit Pertahanan Siber","quotation":"Q00521","request_title":"SEWA FASILITI RND","request_details":"Ujian Rutin Fabrik Kain Pelekat","request_samples":"fabrik kain pelekat","client_id":"40","sample_quantity":"1","customer_reference":"RND00001\/12\/2025","sample_description":"-","tenderer_ref":"-","tender_ref":"-"}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"25/SEW/00006","order_type":"Permohonan Lain-Lain","department":"Bahagian Teknologi Siber","unit":"Unit Pertahanan Siber","quotation":"Q00521","request_title":"SEWA FASILITI RND","request_details":"Ujian Rutin Fabrik Kain Pelekat","request_samples":"fabrik kain pelekat","client_id":"40","sample_quantity":"1","customer_reference":"RND00001/12/2025","sample_description":"-","tenderer_ref":"-","tender_ref":"-"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-03-09 14:30:07]
+Request ID: 25/SEW/00007
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"25\/SEW\/00007","order_type":"Permohonan Lain-Lain","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00525","request_title":"SEWA TANK","request_details":"UJIAN RUTIN TANK","request_samples":"TANK","client_id":"40","sample_quantity":"1","customer_reference":"ST00001\/12\/2025","sample_description":"-","tenderer_ref":"-","tender_ref":"-"}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"25/SEW/00007","order_type":"Permohonan Lain-Lain","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00525","request_title":"SEWA TANK","request_details":"UJIAN RUTIN TANK","request_samples":"TANK","client_id":"40","sample_quantity":"1","customer_reference":"ST00001/12/2025","sample_description":"-","tenderer_ref":"-","tender_ref":"-"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-03-09 16:35:05]
+Request ID: 25/00107
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"25\/00107","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00516","request_title":"PERMOHONAN AS","request_details":"KETERANGAN PERMOHONAN AS","request_samples":"1 SENJATA AK47","client_id":"40","sample_quantity":"1","customer_reference":"AS00001\/12\/2025","sample_description":"UJIAN RUTIN SENJATA AK47","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"25/00107","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00516","request_title":"PERMOHONAN AS","request_details":"KETERANGAN PERMOHONAN AS","request_samples":"1 SENJATA AK47","client_id":"40","sample_quantity":"1","customer_reference":"AS00001/12/2025","sample_description":"UJIAN RUTIN SENJATA AK47","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-02 23:20:03]
+Request ID: 25/00038
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"25\/00038","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Prestasi Angkatan","unit":"Unit Peralatan Personel","quotation":"Q00455","request_title":"PENGUJIAN SARUNG KAKI HITAM","request_details":"full test","request_samples":"sarung kaki hitam","client_id":"43","sample_quantity":"4","customer_reference":"SEJATIARA\/PS\/2025","sample_description":"TIADA","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"25/00038","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Prestasi Angkatan","unit":"Unit Peralatan Personel","quotation":"Q00455","request_title":"PENGUJIAN SARUNG KAKI HITAM","request_details":"full test","request_samples":"sarung kaki hitam","client_id":"43","sample_quantity":"4","customer_reference":"SEJATIARA/PS/2025","sample_description":"TIADA","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-02 23:45:03]
+Request ID: 25/00038
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"25\/00038","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Prestasi Angkatan","unit":"Unit Peralatan Personel","quotation":"Q00539","request_title":"PENGUJIAN SARUNG KAKI HITAM","request_details":"full test","request_samples":"sarung kaki hitam","client_id":"43","sample_quantity":"4","customer_reference":"SEJATIARA\/PS\/2025","sample_description":"TIADA","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"25/00038","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Prestasi Angkatan","unit":"Unit Peralatan Personel","quotation":"Q00539","request_title":"PENGUJIAN SARUNG KAKI HITAM","request_details":"full test","request_samples":"sarung kaki hitam","client_id":"43","sample_quantity":"4","customer_reference":"SEJATIARA/PS/2025","sample_description":"TIADA","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-03 11:20:02]
+Request ID: 26/00022
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00022","order_type":"Ujian Tidak Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"","request_title":"SENJATA M1 GARAND","request_details":"PERMOHONAN UNTUK SENJATA M1 GARAND","request_samples":"SAMPEL UNTUK SENJATA M1 GARAND","client_id":"40","sample_quantity":"1","customer_reference":"TP00002\/04\/2026","sample_description":"UJIAN RUTIN SENJATA M1 GARAND","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"26/00022","order_type":"Ujian Tidak Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"","request_title":"SENJATA M1 GARAND","request_details":"PERMOHONAN UNTUK SENJATA M1 GARAND","request_samples":"SAMPEL UNTUK SENJATA M1 GARAND","client_id":"40","sample_quantity":"1","customer_reference":"TP00002/04/2026","sample_description":"UJIAN RUTIN SENJATA M1 GARAND","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-03 11:50:07]
+Request ID: 26/00023
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00023","order_type":"Ujian Tidak Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"","request_title":"PISTOL 1911 COLT","request_details":"PERMOHONAN UNTUK PISTOL 1911 COLT","request_samples":"SAMEPEL UNTUK PISTOL 1911 COLT","client_id":"40","sample_quantity":"1","customer_reference":"TP00003\/04\/2026","sample_description":"UJIAN RUTIN PISTOL 1911 COLT","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"26/00023","order_type":"Ujian Tidak Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"","request_title":"PISTOL 1911 COLT","request_details":"PERMOHONAN UNTUK PISTOL 1911 COLT","request_samples":"SAMEPEL UNTUK PISTOL 1911 COLT","client_id":"40","sample_quantity":"1","customer_reference":"TP00003/04/2026","sample_description":"UJIAN RUTIN PISTOL 1911 COLT","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-03 12:00:03]
+Request ID: 26/00021
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00021","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00540","request_title":"SENJATA M14","request_details":"PERMOHONAN UNTUK SENJATA M14","request_samples":"SAMPEL SENJATA M14","client_id":"40","sample_quantity":"1","customer_reference":"TP00001\/04\/2026","sample_description":"UJIAN RUTIN SENJATA M14","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"26/00021","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00540","request_title":"SENJATA M14","request_details":"PERMOHONAN UNTUK SENJATA M14","request_samples":"SAMPEL SENJATA M14","client_id":"40","sample_quantity":"1","customer_reference":"TP00001/04/2026","sample_description":"UJIAN RUTIN SENJATA M14","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-03 15:10:03]
+Request ID: 26/00025
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00025","order_type":"Ujian Tender","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00541","request_title":"TENDER UNTUK PISTOL OCELOT","request_details":"PERMOHONAN UNTUK PISTOL OCELOT","request_samples":"SAMPEL PISTOL OCELOT","client_id":"40","sample_quantity":"1","customer_reference":"AS00001\/04\/2026","sample_description":"UJIAN RUTIN PISTOL OCELOT","tenderer_ref":"PR00001","tender_ref":"RT00001\/0304\/2026"}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"26/00025","order_type":"Ujian Tender","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00541","request_title":"TENDER UNTUK PISTOL OCELOT","request_details":"PERMOHONAN UNTUK PISTOL OCELOT","request_samples":"SAMPEL PISTOL OCELOT","client_id":"40","sample_quantity":"1","customer_reference":"AS00001/04/2026","sample_description":"UJIAN RUTIN PISTOL OCELOT","tenderer_ref":"PR00001","tender_ref":"RT00001/0304/2026"},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-06 11:20:03]
+Request ID: 26/00027
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00027","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00542","request_title":"SENJATA SCAR-H","request_details":"PERMOHONAN UNTUK SENJATA SCAR-H","request_samples":"SAMPEL SENJATA SCAR-H","client_id":"40","sample_quantity":"1","customer_reference":"TP00006\/0604\/2026","sample_description":"UJIAN RUTIN SENJATA SCAR-H","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"26/00027","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00542","request_title":"SENJATA SCAR-H","request_details":"PERMOHONAN UNTUK SENJATA SCAR-H","request_samples":"SAMPEL SENJATA SCAR-H","client_id":"40","sample_quantity":"1","customer_reference":"TP00006/0604/2026","sample_description":"UJIAN RUTIN SENJATA SCAR-H","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-06 12:50:03]
+Request ID: 26/00029
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00029","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00543","request_title":"SENJATA ARGUS","request_details":"PERMOHONAN UNTUK SENJATA ARGUS","request_samples":"SAMPEL SENJATA ARGUS","client_id":"40","sample_quantity":"1","customer_reference":"TP00008\/0604\/2026","sample_description":"UJIAN RUTIN SENJATA ARGUS","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 200
+Response: {"data":{"action":"TEST_ORDER","stride_id":"26/00029","order_type":"Ujian Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Senjata","quotation":"Q00543","request_title":"SENJATA ARGUS","request_details":"PERMOHONAN UNTUK SENJATA ARGUS","request_samples":"SAMPEL SENJATA ARGUS","client_id":"40","sample_quantity":"1","customer_reference":"TP00008/0604/2026","sample_description":"UJIAN RUTIN SENJATA ARGUS","tenderer_ref":"","tender_ref":""},"message":"Activation key is valid.","status":"success"}
+
+
+
+Insert Success
+
+[2026-04-07 12:40:02]
+Request ID: 26/00033
+Payload: {"apikey":"QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx","data":{"action":"TEST_ORDER","stride_id":"26\/00033","order_type":"Ujian Tidak Berbayar","department":"Bahagian Teknologi Senjata, Amunisi, Balistik, Eksplosif & Rekabentuk","unit":"Unit Amunisi","quotation":"","request_title":"AMUNISI PISTOL 1911 COLT","request_details":"PERMOHONAN UNTUK AMUNISI PISTOL 1911 COLT","request_samples":"SAMPEL AMUNISI PISTOL 1911 COLT","client_id":"40","sample_quantity":"30","customer_reference":"TP00012\/0704\/2026","sample_description":"UJIAN RUTIN AMUNISI PISTOL 1911 COLT","tenderer_ref":"","tender_ref":""}}
+HTTP Code: 302
+Response: 
+
+
+
+Insert Failed
+

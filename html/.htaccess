@@ -1,0 +1,38 @@
+<IfModule mod_deflate.c>
+  # 1. Hidupkan Compression
+  SetOutputFilter DEFLATE
+
+  # 2. Compress Text (HTML, CSS, JS, Markdown, CSV)
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE text/xml
+  AddOutputFilterByType DEFLATE text/csv
+  AddOutputFilterByType DEFLATE text/markdown
+
+  # 3. Compress Application Data (JSON, XML, JS Variants)
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE application/ld+json
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/atom+xml
+
+  # 4. Compress Font Lama & Imej Vector (JANGAN compress woff/woff2/jpg/png)
+  AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+  AddOutputFilterByType DEFLATE application/x-font-ttf
+  AddOutputFilterByType DEFLATE application/x-font-opentype
+  AddOutputFilterByType DEFLATE application/x-font-truetype
+  AddOutputFilterByType DEFLATE font/ttf
+  AddOutputFilterByType DEFLATE font/eot
+  AddOutputFilterByType DEFLATE font/otf
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE image/x-icon
+
+  # 5. Compatibility Headers
+  # Beritahu proxy server untuk cache versi compressed dan uncompressed secara berasingan
+  Header append Vary Accept-Encoding
+</IfModule>

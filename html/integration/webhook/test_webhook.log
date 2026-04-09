@@ -1,0 +1,66 @@
+[2026-04-06 21:25:38] Incoming multipart/form-data fields: {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "portal_id": "STR123",
+    "test_reference": "BATCH123",
+    "analysts": "John, Mike",
+    "total_tests": "5",
+    "sample_quantity": "10",
+    "total_amount": "250.00"
+}
+[2026-04-06 21:25:38] Incoming multipart/form-data files: [
+    {
+        "field": "files",
+        "name": "Kl0z1bN1m0SaX2Pr_KK_TestReport_AN00001_20250526.pdf",
+        "type": "application\/pdf",
+        "size": 43794,
+        "error": 0
+    },
+    {
+        "field": "files",
+        "name": "0tOTHVMLILWV8WQ9_KK_TestReport_REP0001_20250606.pdf",
+        "type": "application\/pdf",
+        "size": 961,
+        "error": 0
+    }
+]
+[2026-04-06 21:25:38] Response: {"status":"success","message":"Processed(files)","updated":1,"files_added":2,"errors":0}
+[2026-04-06 21:42:30] Incoming multipart/form-data fields: {
+    "apikey": "QPjUx34B7W9ED8DllikJZDy+XKlALodGqnxbW\/9iRGHEOzDAZtNjO0\/H6IUGz1Zx",
+    "portal_id": "26\/00029",
+    "test_reference": "B0355",
+    "analysts": "muhammad",
+    "total_tests": "2",
+    "startdate": "2026-04-06",
+    "sample_quantity": "4",
+    "total_amount": ""
+}
+[2026-04-06 21:42:30] Incoming multipart/form-data files: [
+    {
+        "field": "files",
+        "name": "mVmEGw70wvYLwNfK_KK_TestReport_REP0176_20260406.pdf",
+        "type": "application\/pdf",
+        "size": 148335,
+        "error": 0
+    }
+]
+[2026-04-06 21:42:30] Response: {"status":"success","message":"Processed(files)","updated":1,"files_added":1,"errors":0}
+[2026-04-07 11:31:04] Incoming: 
+[2026-04-07 11:31:49] Incoming: 
+[2026-04-07 11:33:26] Incoming: 
+[2026-04-07 11:34:49] Incoming: 
+[2026-04-07 11:35:12] Incoming: 
+[2026-04-07 11:35:34] Incoming: 
+[2026-04-07 12:36:51] Incoming: 
+[2026-04-07 12:36:57] Incoming: 
+[2026-04-07 12:37:51] Incoming: 
+[2026-04-07 12:38:42] Incoming: 
+[2026-04-07 12:39:29] Incoming multipart/form-data fields: []
+[2026-04-07 12:39:29] Incoming multipart/form-data files: [
+    {
+        "field": "files",
+        "name": "",
+        "type": "",
+        "size": 0,
+        "error": 4
+    }
+]
